@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dynamic Todo List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>✅ My Todo App</h1>
+
+  <div id="addTodoSection">
+    <input type="text" id="todoInput" placeholder="Add new todo..." />
+    <button id="addTodoBtn">Add</button>
+  </div>
+
+  <div id="searchSection">
+    <input type="text" id="searchInput" placeholder="Search todos..." />
+  </div>
+
+  <div id="filterSection">
+    Filter: 
+    <button data-filter="all" class="filter-btn active">All</button>
+    <button data-filter="active" class="filter-btn">Active</button>
+    <button data-filter="completed" class="filter-btn">Completed</button>
+  </div>
+
+  <div id="todoCounter">📝 Todo List (0 total, 0 completed)</div>
+
+  <ul id="todoList"></ul>
+
+  <p id="emptyState" style="display:none;">No todos yet</p>
+  <p id="noResultsState" style="display:none;">No matching todos found</p>
+
+  <script src="script.js"></script>
+</body>
+</html>
